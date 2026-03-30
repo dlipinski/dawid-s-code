@@ -1,0 +1,6 @@
+.env
+node_modules
+old-website.html
+old-screenshot.jpg
+new-website.html
+companies.json

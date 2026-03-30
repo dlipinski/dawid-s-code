@@ -1,0 +1,21 @@
+{
+    "model": "sonnet",
+    "env": {
+        "MAX_THINKING_TOKENS": "10000",
+        "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "50",
+        "CLAUDE_CODE_SUBAGENT_MODEL": "haiku"
+    },
+    "hooks": {
+        "PreToolUse": [
+            {
+                "matcher": "Task",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "jq -e '.tool_input.subagent_type == \"Explore\"' >/dev/null && { echo \"ERROR: Explore subagent is disabled in this environment\" >&2; exit 2; } || exit 0"
+                    }
+                ]
+            }
+        ]
+    }
+}

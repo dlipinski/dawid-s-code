@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style></style>
+</head>
+
+<body>
+
+    <!-- Sticky nav -->
+    <nav class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
+            <a href="#" class="font-bold text-xl">Logo</a>
+
+            <!-- Desktop links -->
+            <ul class="hidden md:flex items-center gap-8 text-sm">
+                <li><a href="#">Link</a></li>
+                <li><a href="#">Link</a></li>
+                <li><a href="#">Link</a></li>
+            </ul>
+
+            <!-- Desktop CTA -->
+            <a href="#" class="hidden md:inline-block px-4 py-2 bg-black text-white text-sm rounded">CTA</a>
+
+            <!-- Hamburger -->
+            <button id="menu-btn" aria-label="Toggle menu" class="md:hidden">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 flex flex-col gap-3 text-sm">
+            <a href="#">Link</a>
+            <a href="#">Link</a>
+            <a href="#">Link</a>
+            <a href="#" class="mt-1 px-4 py-2 bg-black text-white rounded text-center">CTA</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section></section>
+
+    <!-- Services -->
+    <section></section>
+
+    <!-- Testimonials -->
+    <section></section>
+
+    <!-- Final CTA -->
+    <section></section>
+
+    <!-- Footer -->
+    <footer></footer>
+
+    <script>
+        lucide.createIcons()
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden')
+        })
+    </script>
+</body>
+
+</html>
